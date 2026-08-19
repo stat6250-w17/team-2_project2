@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA pft_analytic_dataset
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote pft_analytic_dataset (5 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 1:  Compare the results of the six areas of physical fitness that are part of the PFT test                       across each of the districts in Alameda county combined for year 2014-15 and 2015-16..
+NOTE: Option TITLE2 changed to Rationale: This will help identify which of the six areas is typically challenging for the student population.				 - Aerobic Capacity                                 - Body Composition                                 - Abdominal Strength                                 - Trunk Extension Strength                                 - Upper Body Strength                                 - Flexibility				Grade 5,7 and 9 students who are tested are categorized as healthy(PercNa), needs improvement(PercNb) and high risk(PercNc).                                PE programs can be fine tuned if this analysis reveals that students consistently perform below average in any one of these                                areas..
+NOTE: Option FOOTNOTE changed to The comparison of reveals the districts that have better scores in each area. Based on these results, successful districts can share strategies that are helping their fitness goals in each area..
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

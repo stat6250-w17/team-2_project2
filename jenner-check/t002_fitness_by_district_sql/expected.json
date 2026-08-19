@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T02:05:00Z",
+  "_captured_run_id": "r_001e565ac88344adbd3742edeea6c3f8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote pft_analytic_dataset (5 rows, 16 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

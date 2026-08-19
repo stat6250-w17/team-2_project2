@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_fitness_by_ethnicity_format",
+  "source_file": "STAT6250-01_w17-team-2_project2_data_analysis_by_YW.sas",
+  "source_blob_sha": "5d4bbc86350bd4ff0be81f30f8509097e05bab92",
+  "source_commit": "ad05cbd5e9b6b40e5c19a724e9bbcad04c6e3fb7",
+  "notes": "Research Question 4 of 4 in the YW analysis file: PROC FORMAT defines Report_Number_Format (the ethnicity code lookup, %included from data_preparation.sas in the original), then PROC MEANS with CLASS Report_Number, a WHERE filter to the 8 ethnicity subgroup codes, and the FORMAT statement applying it. Kept the PROC FORMAT and PROC MEANS steps, titles, and footnotes verbatim. Substituted one school's inline DATALINES row per ethnicity subgroup, shaped like the report_number-coded rows of the real merged pft14_16 dataset."
+}

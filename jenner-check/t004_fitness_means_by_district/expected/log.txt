@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA pft14_16
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote pft14_16 (7 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 2: What is the fitness level change across from different district?.
+NOTE: Option TITLE2 changed to Rationale: This would help us to identify which district students have relatively better fitness performance..
+NOTE: Option FOOTNOTE1 changed to From the results we can see that district 31609 has 0% of students who are in health risk..
+NOTE: Option FOOTNOTE2 changed to From the resutls we can see district 76653 grade 5 and grade 7 students have 0% in the health risk zone but their grade 9 students have about 90%. Further research need to be made for this result to see why this is the case..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

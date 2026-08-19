@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_fitness_by_district_sql",
+  "source_file": "STAT6250-01_w17-team-2_project2_data_analysis_by_AS.sas",
+  "source_blob_sha": "0a3707ba84152917d69a91a3dfc8bd15c40f88d7",
+  "source_commit": "ad05cbd5e9b6b40e5c19a724e9bbcad04c6e3fb7",
+  "notes": "Research Question 1 of 3 in the AS analysis file: PROC SQL group-by/avg over the six PFT fitness-zone areas, filtered to school-level (Level_number=1), all-students (report_number=0), fitness-area table (table_number=1). Kept the PROC SQL step, titles, and footnote verbatim. Substituted a small inline DATALINES sample (5 schools across 3 districts) shaped like the real merged PFT ResearchFile schema for the %include'd data-prep pipeline. Added an explicit RUN; after the DATALINES block since the original relies on the next %include'd statement to close the DATA step implicitly, which surfaced a Jenner parser bug (filed as a regression test) when combined with a following comment + FOOTNOTE + PROC SQL."
+}
