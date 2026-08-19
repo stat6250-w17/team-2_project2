@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA pft_analytic_dataset
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote pft_analytic_dataset (6 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 2: Compare the results of of the PFT for the above mentioned test areas based on gender across districts for years 2014-2015                      & 2015-2016 combined..
+NOTE: Option TITLE2 changed to Rationale: This would reveal a performance pattern for male and female students. If the results vary for male Vs. Female in any one specific district,             it can help that district identify the reasons and modify their PE program to reduce the performance deficit..
+NOTE: Option FOOTNOTE changed to The difference, if any, between boys and girls PFT scores reaveals the need to refine the PE curriculum to reduce the gap. This deficit may be a trend across districts or might be an issue at some specific districts..
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

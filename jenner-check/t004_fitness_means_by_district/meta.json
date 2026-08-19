@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_fitness_means_by_district",
+  "source_file": "STAT6250-01_w17-team-2_project2_data_analysis_by_YW.sas",
+  "source_blob_sha": "5d4bbc86350bd4ff0be81f30f8509097e05bab92",
+  "source_commit": "ad05cbd5e9b6b40e5c19a724e9bbcad04c6e3fb7",
+  "notes": "Research Question 2 of 4 in the YW analysis file: PROC MEANS with a CLASS dcode statement comparing the at-risk fitness percentages (perc5c/perc7c/perc9c, renamed on the fly) across districts, plus the RENAME=/LABEL= dressing exactly as the author wrote it. Kept the PROC MEANS step, titles, and footnotes verbatim. Substituted a small inline DATALINES sample (7 schools across 4 districts, including one district with 0% risk to match the footnote's own callout of district 31609) shaped like the merged pft14_16 dataset for the %include'd data-prep pipeline."
+}

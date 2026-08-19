@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_fitness_by_gender_sql",
+  "source_file": "STAT6250-01_w17-team-2_project2_data_analysis_by_AS.sas",
+  "source_blob_sha": "0a3707ba84152917d69a91a3dfc8bd15c40f88d7",
+  "source_commit": "ad05cbd5e9b6b40e5c19a724e9bbcad04c6e3fb7",
+  "notes": "Research Question 2 of 3 in the AS analysis file: same PROC SQL group-by/avg shape as Research Question 1, filtered instead to report_number=14/table_number=3 (the PFT gender-summary report) to compare male vs. female fitness-zone percentages across districts. Kept the PROC SQL step, titles, and footnote verbatim. Substituted inline DATALINES rows shaped like the gender-summary subset of the real PFT ResearchFile schema, and added a closing QUIT; that the original relies on a later research question's QUIT; to provide (this bundle only carries RQ2)."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T02:12:00Z",
+  "_captured_run_id": "r_163c70cb67b84c368621c16a01a5ce23",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: Wrote pft14_16 (8 rows, 7 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

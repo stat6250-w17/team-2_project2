@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep_sort_merge",
+  "source_file": "STAT6250-01_w17-team-2_project2_data_preparation.sas",
+  "source_blob_sha": "be5a2f5041364dee2ffa957e3d38e76d9b50b272",
+  "source_commit": "ad05cbd5e9b6b40e5c19a724e9bbcad04c6e3fb7",
+  "notes": "Original imports 6 xls workbooks via PROC HTTP from a GitHub raw URL then does a 3-way sequential MERGE (PFT+Entities, +Subgroups, +FRPM) preceded by matching PROC SORTs, plus a final PROC SORT NODUPKEY dedup check. Kept the format/merge/sort logic byte-for-byte; substituted small inline DATALINES shaped like the real PFT ResearchFile / Entities / Subgroups / FRPM schemas (verified against the repo's actual .xls files) in place of the PROC HTTP + PROC IMPORT steps, and added a PROC PRINT at the end to surface the merged result. Note the original's own scode=input(School_code,2.) truncates the 7-digit school code to 2 digits, so PFT/FRPM join keys don't perfectly align even with real data — this is the author's own logic, left untouched."
+}

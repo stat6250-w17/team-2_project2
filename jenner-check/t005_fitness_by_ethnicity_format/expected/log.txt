@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Report_Number_Format defined (8 ranges).
+NOTE: DATA pft14_16
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote pft14_16 (8 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 4: What is correlationship between student's ethnicity and their physical fitness level? .
+NOTE: Option TITLE2 changed to Rationale: This should help identify ethnicity impact for students in CA K-12 publich schools.So that we know if there is a correlationship between ethnicity and student fitness level..
+NOTE: Option FOOTNOTE1 changed to From the result, we can see that in general group 7, which is Hispanic, have more percent of students who are at a higher health risk..
+NOTE: Option FOOTNOTE2 changed to From the result, we can see that group 4, which is American Indian, in general have heathier students..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
